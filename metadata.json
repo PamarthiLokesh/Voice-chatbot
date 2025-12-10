@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 100x AI Candidate Voice Bot",
+  "description": "A real-time voice-interactive interview bot powered by Gemini Live API. It adopts the persona of a Senior Frontend Engineer candidate.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
